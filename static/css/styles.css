@@ -1,0 +1,9 @@
+.flash-msg {
+  border-left: 6px solid rgba(0,0,0,0.2);
+}
+.card .form-control.is-invalid {
+  box-shadow: none;
+}
+.card .form-control:focus {
+  box-shadow: none;
+}
